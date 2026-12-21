@@ -39,6 +39,6 @@ data analytics, software development, and healthcare technology.
 
 [LinkedIn](https://www.linkedin.com/in/juan-arturo-zavaleta-cavero-2034a3218/)
 · [Google Scholar](https://scholar.google.com/citations?user=VOsNu6UAAAAJ)
-· [Email](mailto:juanzavaletacavero@gmail.com)
-. [Email](mailto:arturo.zavaleta@pucp.edu.pe)
-. [Email](mailto:juan.zavaleta@upch.pe)
+· [Email PERSONAL](mailto:juanzavaletacavero@gmail.com)
+. [Email PUCP](mailto:arturo.zavaleta@pucp.edu.pe)
+. [Email UPCH](mailto:juan.zavaleta@upch.pe)
