@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/intro.svg" width="100%" alt="Juan Arturo Zavaleta Cavero - Biomedical Engineer, Data Science and AI, Software and Cloud" />
+  <img src="assets/intro.gif" width="100%" alt="Juan Arturo Zavaleta Cavero - Biomedical Engineer, Data Science and AI, Software and Cloud" />
 </p>
 
 <p align="center">
