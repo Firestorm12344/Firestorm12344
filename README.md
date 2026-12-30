@@ -6,6 +6,8 @@
   <a href="docs/Juan_Arturo_Zavaleta_Cavero_CV.pdf"><img src="assets/cv.svg" width="155" alt="View my CV" /></a>
   <a href="https://www.linkedin.com/in/juan-arturo-zavaleta-cavero-2034a3218/"><img src="assets/linkedin.svg" width="155" alt="LinkedIn" /></a>
   <a href="mailto:juanzavaletacavero@gmail.com"><img src="assets/email.svg" width="155" alt="Email me" /></a>
+  <br/><br/>
+  <a href="https://firestorm12344.github.io/"><strong>🌐 Visit my personal website ↗</strong></a>
 </p>
 
 ## About me
@@ -18,7 +20,27 @@ My work spans biomedical sensing, data analysis, and software development. I dev
   <img src="assets/domains.svg" width="100%" alt="Areas of work: Biomedical Engineering, Data Science and AI, Software and Cloud" />
 </p>
 
-## Selected software & data projects
+## Explore projects by area
+
+Choose an area below to expand its projects and available repositories.
+
+<details>
+<summary><strong>📊 Data &amp; AI</strong> — Hospital Analytics · ECG &amp; HRV</summary>
+
+### Hospital Length of Stay & Discharge Prediction
+Clinical prediction using admission data from more than 13,000 patients for the IFMBE Scientific Challenge. Data preparation, model comparison, and evaluation using clinical and demographic variables.
+
+[Read publication →](https://doi.org/10.1007/978-3-032-20291-8_42)
+
+### Ultra-Short ECG & HRV Analysis
+Feature extraction, statistical discrimination, and arrhythmia classification using 10-second ECG recordings.
+
+[Read publication →](https://doi.org/10.1109/CCE72160.2026.11734966)
+
+</details>
+
+<details>
+<summary><strong>☁️ Software &amp; Cloud</strong> — CT DICOM · ECG Server · AirLima · Automation</summary>
 
 ### CT DICOM AI
 A medical-image analysis application combining a DICOM workflow with AI inference, PostgreSQL, authentication, and Docker-based deployment.
@@ -31,18 +53,29 @@ A server-based application for uploading, processing, and classifying ECG record
 [Explore repository →](https://github.com/Firestorm12344/ECG_classification_server)
 
 ### AirLima — In development
-An air-quality data project exploring automated data workflows, API services, PostgreSQL storage, and a containerized local architecture. Cloud deployment is an ongoing development area.
+An air-quality data project exploring automated workflows, API services, PostgreSQL storage, and a containerized local architecture.
 
-### Workflow Automation
+### Business Workflow Automation
 Practical n8n workflows integrating Google Forms, Google Sheets, notifications, and purchase-status tracking for a furniture business.
 
-## Biomedical research & projects
+</details>
 
-- **SUNQUI:** wearable ECG acquisition, embedded electronics, wireless communication, and arrhythmia classification.
-- **Parkinson's movement monitoring:** inertial sensing, wearable-system integration, and physiological time-series analysis.
-- **Ultra-short ECG & HRV:** feature extraction, statistical discrimination, and arrhythmia classification.
-- **Quantitative ultrasound:** acoustic simulation, attenuation estimation, regularization, and physics-informed learning.
-- **Clinical prediction:** hospital length-of-stay and discharge modeling using admission data.
+<details>
+<summary><strong>🔬 Biomedical Engineering</strong> — SUNQUI · Parkinson’s Monitoring</summary>
+
+### SUNQUI
+Wearable ECG acquisition, embedded electronics, wireless communication, and arrhythmia classification.
+
+[Read publication →](https://doi.org/10.1109/EMBC58623.2025.11251775)
+
+### Parkinson’s Movement Monitoring
+Inertial sensing, wearable-system integration, and physiological time-series analysis for ambulatory gait monitoring.
+
+[Read publication →](https://doi.org/10.1109/CCE72160.2026.11734928)
+
+</details>
+
+[Explore the interactive portfolio on my website →](https://firestorm12344.github.io/#work)
 
 ## Selected publications
 
