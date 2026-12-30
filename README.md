@@ -25,7 +25,7 @@ My work spans biomedical sensing, data analysis, and software development. I dev
 Choose an area below to expand its projects and available repositories.
 
 <details>
-<summary><strong>📊 Data &amp; AI</strong> — Hospital Analytics · ECG &amp; HRV</summary>
+<summary><img src="assets/data-ai.gif" width="72" height="72" align="absmiddle" alt="" /> &nbsp; <strong>Data &amp; AI</strong></summary>
 
 ### Hospital Length of Stay & Discharge Prediction
 Clinical prediction using admission data from more than 13,000 patients for the IFMBE Scientific Challenge. Data preparation, model comparison, and evaluation using clinical and demographic variables.
@@ -40,7 +40,7 @@ Feature extraction, statistical discrimination, and arrhythmia classification us
 </details>
 
 <details>
-<summary><strong>☁️ Software &amp; Cloud</strong> — CT DICOM · ECG Server · AirLima · Automation</summary>
+<summary><img src="assets/software-cloud.gif" width="72" height="72" align="absmiddle" alt="" /> &nbsp; <strong>Software &amp; Cloud</strong></summary>
 
 ### CT DICOM AI
 A medical-image analysis application combining a DICOM workflow with AI inference, PostgreSQL, authentication, and Docker-based deployment.
@@ -61,7 +61,7 @@ Practical n8n workflows integrating Google Forms, Google Sheets, notifications, 
 </details>
 
 <details>
-<summary><strong>🔬 Biomedical Engineering</strong> — SUNQUI · Parkinson’s Monitoring</summary>
+<summary><img src="assets/biomedical.gif" width="72" height="72" align="absmiddle" alt="" /> &nbsp; <strong>Biomedical Engineering</strong></summary>
 
 ### SUNQUI
 Wearable ECG acquisition, embedded electronics, wireless communication, and arrhythmia classification.
