@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="25" viewBox="0 0 380 25">
 <rect x="0" y="1" width="106" height="23" rx="11.5" fill="#132c39"/>
-<text x="53.0" y="16" text-anchor="middle" fill="#77c7f4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Automation</text>
+<text x="53.0" y="16" text-anchor="middle" fill="#77c7f4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Automation</text>
 <rect x="113" y="1" width="171" height="23" rx="11.5" fill="#182e4a"/>
-<text x="198.5" y="16" text-anchor="middle" fill="#91bbfc" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Business Operations</text>
+<text x="198.5" y="16" text-anchor="middle" fill="#91bbfc" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Business Operations</text>
 <rect x="291" y="1" width="89" height="23" rx="11.5" fill="#30233e"/>
-<text x="335.5" y="16" text-anchor="middle" fill="#cbaaf1" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Workflow</text>
+<text x="335.5" y="16" text-anchor="middle" fill="#cbaaf1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Workflow</text>
 </svg>

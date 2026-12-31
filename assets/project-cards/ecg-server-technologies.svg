@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="428" height="25" viewBox="0 0 428 25">
 <rect x="0" y="1" width="50" height="23" rx="11.5" fill="#303236"/>
-<text x="25.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">ECG</text>
+<text x="25.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">ECG</text>
 <rect x="57" y="1" width="112" height="23" rx="11.5" fill="#303236"/>
-<text x="113.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Backend API</text>
+<text x="113.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Backend API</text>
 <rect x="176" y="1" width="130" height="23" rx="11.5" fill="#303236"/>
-<text x="241.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Signal analysis</text>
+<text x="241.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Signal analysis</text>
 <rect x="313" y="1" width="115" height="23" rx="11.5" fill="#303236"/>
-<text x="370.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Visualization</text>
+<text x="370.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Visualization</text>
 </svg>

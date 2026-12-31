@@ -33,9 +33,9 @@ I work at the intersection of **healthcare, data analytics, AI, and software sys
 
 <p><img src="assets/project-cards/healthcare-categories.svg" alt="Healthcare · Data Analytics · Data Engineering" /></p>
 
-<h3>Healthcare Diabetes Analytics</h3>
+<h4>Healthcare Diabetes Analytics</h4>
 
-<p>End-to-end analysis of hospital stays, early readmissions and inpatient resource utilization, integrating relational databases, automated ETL and interactive reporting.</p>
+<p><sub>End-to-end analysis of hospital stays, early readmissions and inpatient resource utilization, integrating relational databases, automated ETL and interactive reporting.</sub></p>
 
 <p><img src="assets/project-cards/healthcare-metrics.svg" width="100%" alt="101,766 Encounters · 71,518 Patients · 11.39% Early readmission" /></p>
 
@@ -58,9 +58,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 
 <p><img src="assets/project-cards/los-categories.svg" alt="Healthcare · Data &amp; AI · Clinical Prediction" /></p>
 
-<h3>Hospital Length of Stay &amp; Discharge Prediction</h3>
+<h4>Hospital Length of Stay &amp; Discharge Prediction</h4>
 
-<p>Clinical prediction using admission data from more than 13,000 patients for the IFMBE Scientific Challenge. Data preparation, model comparison and evaluation with clinical and demographic variables.</p>
+<p><sub>Clinical prediction using admission data from more than 13,000 patients for the IFMBE Scientific Challenge. Data preparation, model comparison and evaluation with clinical and demographic variables.</sub></p>
 
 <p><img src="assets/project-cards/los-metrics.svg" width="100%" alt="13,000+ Patients · IFMBE Scientific Challenge · Springer 2026 Publication" /></p>
 
@@ -71,9 +71,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 <hr />
 <p><img src="assets/project-cards/hrv-categories.svg" alt="Biomedical AI · Signal Processing · Data Analysis" /></p>
 
-<h3>Ultra-Short ECG &amp; HRV Analysis</h3>
+<h4>Ultra-Short ECG &amp; HRV Analysis</h4>
 
-<p>Feature extraction, statistical discrimination and arrhythmia classification using 10-second ECG recordings.</p>
+<p><sub>Feature extraction, statistical discrimination and arrhythmia classification using 10-second ECG recordings.</sub></p>
 
 <p><img src="assets/project-cards/hrv-metrics.svg" width="100%" alt="10 seconds ECG window · IEEE CCE 2026 Publication" /></p>
 
@@ -88,9 +88,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 
 <p><img src="assets/project-cards/dicom-categories.svg" alt="Healthcare · Software · Medical Imaging" /></p>
 
-<h3>CT DICOM AI</h3>
+<h4>CT DICOM AI</h4>
 
-<p>A medical-image analysis application combining a DICOM workflow with AI inference, PostgreSQL, authentication and Docker-based deployment.</p>
+<p><sub>A medical-image analysis application combining a DICOM workflow with AI inference, PostgreSQL, authentication and Docker-based deployment.</sub></p>
 
 <p><img src="assets/project-cards/dicom-technologies.svg" alt="DICOM · AI inference · PostgreSQL · Docker" /></p>
 
@@ -99,9 +99,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 <hr />
 <p><img src="assets/project-cards/ecg-server-categories.svg" alt="Healthcare · Backend · Biomedical AI" /></p>
 
-<h3>ECG Classification Server</h3>
+<h4>ECG Classification Server</h4>
 
-<p>A server-based application for uploading, processing and classifying ECG recordings, connecting a backend API with signal analysis and visualization.</p>
+<p><sub>A server-based application for uploading, processing and classifying ECG recordings, connecting a backend API with signal analysis and visualization.</sub></p>
 
 <p><img src="assets/project-cards/ecg-server-technologies.svg" alt="ECG · Backend API · Signal analysis · Visualization" /></p>
 
@@ -110,9 +110,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 <hr />
 <p><img src="assets/project-cards/airlima-categories.svg" alt="Environmental Data · Data Engineering · Software" /></p>
 
-<h3>AirLima</h3>
+<h4>AirLima</h4>
 
-<p>An air-quality data project exploring automated workflows, API services, PostgreSQL storage and a containerized local architecture.</p>
+<p><sub>An air-quality data project exploring automated workflows, API services, PostgreSQL storage and a containerized local architecture.</sub></p>
 
 <p><img src="assets/project-cards/airlima-technologies.svg" alt="APIs · PostgreSQL · Docker · Automation" /></p>
 
@@ -121,9 +121,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 <hr />
 <p><img src="assets/project-cards/automation-categories.svg" alt="Automation · Business Operations · Workflow" /></p>
 
-<h3>Business Workflow Automation</h3>
+<h4>Business Workflow Automation</h4>
 
-<p>Practical n8n workflows integrating Google Forms, Google Sheets, notifications and purchase-status tracking for a furniture business.</p>
+<p><sub>Practical n8n workflows integrating Google Forms, Google Sheets, notifications and purchase-status tracking for a furniture business.</sub></p>
 
 <p><img src="assets/project-cards/automation-technologies.svg" alt="n8n · Google Forms · Google Sheets · Automation" /></p>
 
@@ -134,9 +134,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 
 <p><img src="assets/project-cards/sunqui-categories.svg" alt="Biomedical Engineering · Wearables · AI" /></p>
 
-<h3>SUNQUI</h3>
+<h4>SUNQUI</h4>
 
-<p>Wearable ECG acquisition, embedded electronics, wireless communication and arrhythmia classification.</p>
+<p><sub>Wearable ECG acquisition, embedded electronics, wireless communication and arrhythmia classification.</sub></p>
 
 <p><img src="assets/project-cards/sunqui-metrics.svg" width="100%" alt="IEEE EMBC 2025 Publication" /></p>
 
@@ -147,9 +147,9 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 <hr />
 <p><img src="assets/project-cards/parkinson-categories.svg" alt="Biomedical Engineering · IoT · Neurotechnology" /></p>
 
-<h3>Parkinson’s Movement Monitoring</h3>
+<h4>Parkinson’s Movement Monitoring</h4>
 
-<p>Inertial sensing, wearable-system integration and physiological time-series analysis for ambulatory gait monitoring.</p>
+<p><sub>Inertial sensing, wearable-system integration and physiological time-series analysis for ambulatory gait monitoring.</sub></p>
 
 <p><img src="assets/project-cards/parkinson-metrics.svg" width="100%" alt="IEEE CCE 2026 Publication" /></p>
 

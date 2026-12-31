@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="377" height="25" viewBox="0 0 377 25">
 <rect x="0" y="1" width="70" height="23" rx="11.5" fill="#303236"/>
-<text x="35.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">DICOM</text>
+<text x="35.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">DICOM</text>
 <rect x="77" y="1" width="109" height="23" rx="11.5" fill="#303236"/>
-<text x="131.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">AI inference</text>
+<text x="131.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">AI inference</text>
 <rect x="193" y="1" width="106" height="23" rx="11.5" fill="#303236"/>
-<text x="246.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">PostgreSQL</text>
+<text x="246.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">PostgreSQL</text>
 <rect x="306" y="1" width="71" height="23" rx="11.5" fill="#303236"/>
-<text x="341.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Docker</text>
+<text x="341.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Docker</text>
 </svg>

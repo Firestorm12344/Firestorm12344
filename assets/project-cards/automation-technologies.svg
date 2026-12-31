@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="422" height="25" viewBox="0 0 422 25">
 <rect x="0" y="1" width="48" height="23" rx="11.5" fill="#303236"/>
-<text x="24.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">n8n</text>
+<text x="24.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">n8n</text>
 <rect x="55" y="1" width="121" height="23" rx="11.5" fill="#303236"/>
-<text x="115.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Google Forms</text>
+<text x="115.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Google Forms</text>
 <rect x="183" y="1" width="126" height="23" rx="11.5" fill="#303236"/>
-<text x="246.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Google Sheets</text>
+<text x="246.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Google Sheets</text>
 <rect x="316" y="1" width="106" height="23" rx="11.5" fill="#303236"/>
-<text x="369.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Automation</text>
+<text x="369.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Automation</text>
 </svg>

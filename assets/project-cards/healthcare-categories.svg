@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="25" viewBox="0 0 390 25">
 <rect x="0" y="1" width="101" height="23" rx="11.5" fill="#132c39"/>
-<text x="50.5" y="16" text-anchor="middle" fill="#77c7f4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Healthcare</text>
+<text x="50.5" y="16" text-anchor="middle" fill="#77c7f4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Healthcare</text>
 <rect x="108" y="1" width="127" height="23" rx="11.5" fill="#182e4a"/>
-<text x="171.5" y="16" text-anchor="middle" fill="#91bbfc" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Data Analytics</text>
+<text x="171.5" y="16" text-anchor="middle" fill="#91bbfc" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Data Analytics</text>
 <rect x="242" y="1" width="148" height="23" rx="11.5" fill="#30233e"/>
-<text x="316.0" y="16" text-anchor="middle" fill="#cbaaf1" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Data Engineering</text>
+<text x="316.0" y="16" text-anchor="middle" fill="#cbaaf1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Data Engineering</text>
 </svg>
