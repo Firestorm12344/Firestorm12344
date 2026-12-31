@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="419" height="25" viewBox="0 0 419 25">
+<rect x="0" y="1" width="111" height="23" rx="11.5" fill="#303236"/>
+<text x="55.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Clinical data</text>
+<rect x="118" y="1" width="147" height="23" rx="11.5" fill="#303236"/>
+<text x="191.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Machine learning</text>
+<rect x="272" y="1" width="147" height="23" rx="11.5" fill="#303236"/>
+<text x="345.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Model evaluation</text>
+</svg>

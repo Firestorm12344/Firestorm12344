@@ -18,7 +18,6 @@
   <a href="#selected-publications">Publications</a>
 </p>
 
-<hr />
 
 ## About me
 
@@ -32,33 +31,21 @@ I work at the intersection of **healthcare, data analytics, AI, and software sys
 
 ## Featured project
 
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Healthcare" src="https://img.shields.io/badge/Healthcare-176B87?style=flat" /> &nbsp; <img alt="Data Analytics" src="https://img.shields.io/badge/Data%20Analytics-2563A5?style=flat" /> &nbsp; <img alt="Data Engineering" src="https://img.shields.io/badge/Data%20Engineering-7653A1?style=flat" /></p>
+<p><img src="assets/project-cards/healthcare-categories.svg" alt="Healthcare · Data Analytics · Data Engineering" /></p>
+
 <h3>Healthcare Diabetes Analytics</h3>
-<p>End-to-end analysis of hospital stays, early readmissions and inpatient resource utilization, integrating relational databases, automated ETL and interactive reporting using the public UCI Diabetes dataset.</p>
-<table width="100%">
-<tr>
-<td align="center" width="33%"><strong>101,766</strong><br /><sub>Encounters</sub></td>
-<td align="center" width="33%"><strong>71,518</strong><br /><sub>Patients</sub></td>
-<td align="center" width="33%"><strong>11.39%</strong><br /><sub>Recorded early readmission</sub></td>
-</tr>
-</table>
-<p><img alt="Python" src="https://img.shields.io/badge/Python-555D68?style=flat" /> &nbsp; <img alt="Pandas" src="https://img.shields.io/badge/Pandas-555D68?style=flat" /> &nbsp; <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-555D68?style=flat" /> &nbsp; <img alt="Docker" src="https://img.shields.io/badge/Docker-555D68?style=flat" /> &nbsp; <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics"><strong>View Repository ↗</strong></a></td>
-</tr>
-<tr>
-<td align="center" width="50%"><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics#system-architecture"><strong>Architecture &amp; ETL ↗</strong></a></td>
-<td align="center" width="50%"><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics#10-power-bi-dashboard"><strong>Power BI Dashboard ↗</strong></a></td>
-</tr>
-</table>
-<p><sub>Completed local implementation; cloud deployment is a planned extension.</sub></p>
-</td>
-</tr>
-</table>
+
+<p>End-to-end analysis of hospital stays, early readmissions and inpatient resource utilization, integrating relational databases, automated ETL and interactive reporting.</p>
+
+<p><img src="assets/project-cards/healthcare-metrics.svg" width="100%" alt="101,766 Encounters · 71,518 Patients · 11.39% Early readmission" /></p>
+
+<p><img src="assets/project-cards/healthcare-technologies.svg" alt="Python · Pandas · PostgreSQL · Docker · Power BI" /></p>
+
+<p align="center"><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics"><img src="assets/project-cards/view-repository.svg" width="100%" alt="View Repository" /></a></p>
+
+<p align="center"><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics#system-architecture"><img src="assets/project-cards/architecture-etl.svg" width="49%" alt="Architecture &amp; ETL" /></a><a href="https://github.com/Firestorm12344/healthcare-diabetes-analytics#10-power-bi-dashboard"><img src="assets/project-cards/power-bi-dashboard.svg" width="49%" alt="Power BI Dashboard" /></a></p>
+
+<p><sub>Local implementation complete · Cloud deployment planned. Early readmission: 11,314 / 99,343 eligible encounters.</sub></p>
 
 
 ## Explore projects by area
@@ -69,156 +56,111 @@ Projects are grouped by their primary focus; many integrate biomedical engineeri
 
 <p><img src="assets/data-ai.gif" width="62" height="62" align="absmiddle" alt="Data and AI" /> &nbsp; <strong>Statistical analysis, clinical data and machine learning</strong></p>
 
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Healthcare" src="https://img.shields.io/badge/Healthcare-176B87?style=flat" /> &nbsp; <img alt="Data &amp; AI" src="https://img.shields.io/badge/Data%20%26%20AI-2563A5?style=flat" /> &nbsp; <img alt="Clinical Prediction" src="https://img.shields.io/badge/Clinical%20Prediction-7653A1?style=flat" /></p>
+<p><img src="assets/project-cards/los-categories.svg" alt="Healthcare · Data &amp; AI · Clinical Prediction" /></p>
+
 <h3>Hospital Length of Stay &amp; Discharge Prediction</h3>
+
 <p>Clinical prediction using admission data from more than 13,000 patients for the IFMBE Scientific Challenge. Data preparation, model comparison and evaluation with clinical and demographic variables.</p>
-<table width="100%">
-<tr>
-<td align="center" width="33%"><strong>13,000+</strong><br /><sub>Patients</sub></td>
-<td align="center" width="33%"><strong>IFMBE</strong><br /><sub>Scientific Challenge</sub></td>
-<td align="center" width="33%"><strong>Springer 2026</strong><br /><sub>Publication</sub></td>
-</tr>
-</table>
-<p><img alt="Clinical data" src="https://img.shields.io/badge/Clinical%20data-555D68?style=flat" /> &nbsp; <img alt="Machine learning" src="https://img.shields.io/badge/Machine%20learning-555D68?style=flat" /> &nbsp; <img alt="Model evaluation" src="https://img.shields.io/badge/Model%20evaluation-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://doi.org/10.1007/978-3-032-20291-8_42"><strong>Read Publication ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Biomedical AI" src="https://img.shields.io/badge/Biomedical%20AI-176B87?style=flat" /> &nbsp; <img alt="Signal Processing" src="https://img.shields.io/badge/Signal%20Processing-2563A5?style=flat" /> &nbsp; <img alt="Data Analysis" src="https://img.shields.io/badge/Data%20Analysis-7653A1?style=flat" /></p>
+
+<p><img src="assets/project-cards/los-metrics.svg" width="100%" alt="13,000+ Patients · IFMBE Scientific Challenge · Springer 2026 Publication" /></p>
+
+<p><img src="assets/project-cards/los-technologies.svg" alt="Clinical data · Machine learning · Model evaluation" /></p>
+
+<p align="center"><a href="https://doi.org/10.1007/978-3-032-20291-8_42"><img src="assets/project-cards/read-publication.svg" width="100%" alt="Read Publication" /></a></p>
+
+<hr />
+<p><img src="assets/project-cards/hrv-categories.svg" alt="Biomedical AI · Signal Processing · Data Analysis" /></p>
+
 <h3>Ultra-Short ECG &amp; HRV Analysis</h3>
+
 <p>Feature extraction, statistical discrimination and arrhythmia classification using 10-second ECG recordings.</p>
-<table width="100%">
-<tr>
-<td align="center" width="50%"><strong>10 seconds</strong><br /><sub>ECG window</sub></td>
-<td align="center" width="50%"><strong>IEEE CCE 2026</strong><br /><sub>Publication</sub></td>
-</tr>
-</table>
-<p><img alt="ECG" src="https://img.shields.io/badge/ECG-555D68?style=flat" /> &nbsp; <img alt="HRV" src="https://img.shields.io/badge/HRV-555D68?style=flat" /> &nbsp; <img alt="Feature extraction" src="https://img.shields.io/badge/Feature%20extraction-555D68?style=flat" /> &nbsp; <img alt="Statistical analysis" src="https://img.shields.io/badge/Statistical%20analysis-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://doi.org/10.1109/CCE72160.2026.11734966"><strong>Read Publication ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+
+<p><img src="assets/project-cards/hrv-metrics.svg" width="100%" alt="10 seconds ECG window · IEEE CCE 2026 Publication" /></p>
+
+<p><img src="assets/project-cards/hrv-technologies.svg" alt="ECG · HRV · Feature extraction · Statistical analysis" /></p>
+
+<p align="center"><a href="https://doi.org/10.1109/CCE72160.2026.11734966"><img src="assets/project-cards/read-publication.svg" width="100%" alt="Read Publication" /></a></p>
 
 
 ## Software & Cloud
 
 <p><img src="assets/software-cloud.gif" width="62" height="62" align="absmiddle" alt="Software and Cloud" /> &nbsp; <strong>APIs, containers, data systems and automation</strong></p>
 
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Healthcare" src="https://img.shields.io/badge/Healthcare-176B87?style=flat" /> &nbsp; <img alt="Software" src="https://img.shields.io/badge/Software-2563A5?style=flat" /> &nbsp; <img alt="Medical Imaging" src="https://img.shields.io/badge/Medical%20Imaging-7653A1?style=flat" /></p>
+<p><img src="assets/project-cards/dicom-categories.svg" alt="Healthcare · Software · Medical Imaging" /></p>
+
 <h3>CT DICOM AI</h3>
+
 <p>A medical-image analysis application combining a DICOM workflow with AI inference, PostgreSQL, authentication and Docker-based deployment.</p>
-<p><img alt="DICOM" src="https://img.shields.io/badge/DICOM-555D68?style=flat" /> &nbsp; <img alt="AI inference" src="https://img.shields.io/badge/AI%20inference-555D68?style=flat" /> &nbsp; <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-555D68?style=flat" /> &nbsp; <img alt="Docker" src="https://img.shields.io/badge/Docker-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://github.com/Firestorm12344/ct-dicom-ai"><strong>View Repository ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Healthcare" src="https://img.shields.io/badge/Healthcare-176B87?style=flat" /> &nbsp; <img alt="Backend" src="https://img.shields.io/badge/Backend-2563A5?style=flat" /> &nbsp; <img alt="Biomedical AI" src="https://img.shields.io/badge/Biomedical%20AI-7653A1?style=flat" /></p>
+
+<p><img src="assets/project-cards/dicom-technologies.svg" alt="DICOM · AI inference · PostgreSQL · Docker" /></p>
+
+<p align="center"><a href="https://github.com/Firestorm12344/ct-dicom-ai"><img src="assets/project-cards/view-repository.svg" width="100%" alt="View Repository" /></a></p>
+
+<hr />
+<p><img src="assets/project-cards/ecg-server-categories.svg" alt="Healthcare · Backend · Biomedical AI" /></p>
+
 <h3>ECG Classification Server</h3>
+
 <p>A server-based application for uploading, processing and classifying ECG recordings, connecting a backend API with signal analysis and visualization.</p>
-<p><img alt="ECG" src="https://img.shields.io/badge/ECG-555D68?style=flat" /> &nbsp; <img alt="Backend API" src="https://img.shields.io/badge/Backend%20API-555D68?style=flat" /> &nbsp; <img alt="Signal analysis" src="https://img.shields.io/badge/Signal%20analysis-555D68?style=flat" /> &nbsp; <img alt="Visualization" src="https://img.shields.io/badge/Visualization-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://github.com/Firestorm12344/ECG_classification_server"><strong>View Repository ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Environmental Data" src="https://img.shields.io/badge/Environmental%20Data-176B87?style=flat" /> &nbsp; <img alt="Data Engineering" src="https://img.shields.io/badge/Data%20Engineering-2563A5?style=flat" /> &nbsp; <img alt="Software" src="https://img.shields.io/badge/Software-7653A1?style=flat" /></p>
+
+<p><img src="assets/project-cards/ecg-server-technologies.svg" alt="ECG · Backend API · Signal analysis · Visualization" /></p>
+
+<p align="center"><a href="https://github.com/Firestorm12344/ECG_classification_server"><img src="assets/project-cards/view-repository.svg" width="100%" alt="View Repository" /></a></p>
+
+<hr />
+<p><img src="assets/project-cards/airlima-categories.svg" alt="Environmental Data · Data Engineering · Software" /></p>
+
 <h3>AirLima</h3>
+
 <p>An air-quality data project exploring automated workflows, API services, PostgreSQL storage and a containerized local architecture.</p>
-<p><img alt="APIs" src="https://img.shields.io/badge/APIs-555D68?style=flat" /> &nbsp; <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-555D68?style=flat" /> &nbsp; <img alt="Docker" src="https://img.shields.io/badge/Docker-555D68?style=flat" /> &nbsp; <img alt="Automation" src="https://img.shields.io/badge/Automation-555D68?style=flat" /></p>
+
+<p><img src="assets/project-cards/airlima-technologies.svg" alt="APIs · PostgreSQL · Docker · Automation" /></p>
+
 <p><sub>In development</sub></p>
-</td>
-</tr>
-</table>
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Automation" src="https://img.shields.io/badge/Automation-176B87?style=flat" /> &nbsp; <img alt="Business Operations" src="https://img.shields.io/badge/Business%20Operations-2563A5?style=flat" /> &nbsp; <img alt="Workflow" src="https://img.shields.io/badge/Workflow-7653A1?style=flat" /></p>
+
+<hr />
+<p><img src="assets/project-cards/automation-categories.svg" alt="Automation · Business Operations · Workflow" /></p>
+
 <h3>Business Workflow Automation</h3>
+
 <p>Practical n8n workflows integrating Google Forms, Google Sheets, notifications and purchase-status tracking for a furniture business.</p>
-<p><img alt="n8n" src="https://img.shields.io/badge/n8n-555D68?style=flat" /> &nbsp; <img alt="Google Forms" src="https://img.shields.io/badge/Google%20Forms-555D68?style=flat" /> &nbsp; <img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets-555D68?style=flat" /> &nbsp; <img alt="Automation" src="https://img.shields.io/badge/Automation-555D68?style=flat" /></p>
-</td>
-</tr>
-</table>
+
+<p><img src="assets/project-cards/automation-technologies.svg" alt="n8n · Google Forms · Google Sheets · Automation" /></p>
 
 
 ## Biomedical Engineering
 
 <p><img src="assets/biomedical.gif" width="62" height="62" align="absmiddle" alt="Biomedical Engineering" /> &nbsp; <strong>Wearable devices, embedded sensing and physiological signals</strong></p>
 
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Biomedical Engineering" src="https://img.shields.io/badge/Biomedical%20Engineering-176B87?style=flat" /> &nbsp; <img alt="Wearables" src="https://img.shields.io/badge/Wearables-2563A5?style=flat" /> &nbsp; <img alt="AI" src="https://img.shields.io/badge/AI-7653A1?style=flat" /></p>
+<p><img src="assets/project-cards/sunqui-categories.svg" alt="Biomedical Engineering · Wearables · AI" /></p>
+
 <h3>SUNQUI</h3>
+
 <p>Wearable ECG acquisition, embedded electronics, wireless communication and arrhythmia classification.</p>
-<table width="100%">
-<tr>
-<td align="center" width="100%"><strong>IEEE EMBC 2025</strong><br /><sub>Publication</sub></td>
-</tr>
-</table>
-<p><img alt="ECG" src="https://img.shields.io/badge/ECG-555D68?style=flat" /> &nbsp; <img alt="Embedded systems" src="https://img.shields.io/badge/Embedded%20systems-555D68?style=flat" /> &nbsp; <img alt="Wireless" src="https://img.shields.io/badge/Wireless-555D68?style=flat" /> &nbsp; <img alt="AI" src="https://img.shields.io/badge/AI-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://doi.org/10.1109/EMBC58623.2025.11251775"><strong>Read Publication ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-<table width="100%">
-<tr>
-<td valign="top" width="100%">
-<p><img alt="Biomedical Engineering" src="https://img.shields.io/badge/Biomedical%20Engineering-176B87?style=flat" /> &nbsp; <img alt="IoT" src="https://img.shields.io/badge/IoT-2563A5?style=flat" /> &nbsp; <img alt="Neurotechnology" src="https://img.shields.io/badge/Neurotechnology-7653A1?style=flat" /></p>
+
+<p><img src="assets/project-cards/sunqui-metrics.svg" width="100%" alt="IEEE EMBC 2025 Publication" /></p>
+
+<p><img src="assets/project-cards/sunqui-technologies.svg" alt="ECG · Embedded systems · Wireless · AI" /></p>
+
+<p align="center"><a href="https://doi.org/10.1109/EMBC58623.2025.11251775"><img src="assets/project-cards/read-publication.svg" width="100%" alt="Read Publication" /></a></p>
+
+<hr />
+<p><img src="assets/project-cards/parkinson-categories.svg" alt="Biomedical Engineering · IoT · Neurotechnology" /></p>
+
 <h3>Parkinson’s Movement Monitoring</h3>
+
 <p>Inertial sensing, wearable-system integration and physiological time-series analysis for ambulatory gait monitoring.</p>
-<table width="100%">
-<tr>
-<td align="center" width="100%"><strong>IEEE CCE 2026</strong><br /><sub>Publication</sub></td>
-</tr>
-</table>
-<p><img alt="IMUs" src="https://img.shields.io/badge/IMUs-555D68?style=flat" /> &nbsp; <img alt="Wearables" src="https://img.shields.io/badge/Wearables-555D68?style=flat" /> &nbsp; <img alt="IoT" src="https://img.shields.io/badge/IoT-555D68?style=flat" /> &nbsp; <img alt="Signal processing" src="https://img.shields.io/badge/Signal%20processing-555D68?style=flat" /></p>
-<table width="100%">
-<tr>
-<td align="center" colspan="2"><a href="https://doi.org/10.1109/CCE72160.2026.11734928"><strong>Read Publication ↗</strong></a></td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
+
+<p><img src="assets/project-cards/parkinson-metrics.svg" width="100%" alt="IEEE CCE 2026 Publication" /></p>
+
+<p><img src="assets/project-cards/parkinson-technologies.svg" alt="IMUs · Wearables · IoT · Signal processing" /></p>
+
+<p align="center"><a href="https://doi.org/10.1109/CCE72160.2026.11734928"><img src="assets/project-cards/read-publication.svg" width="100%" alt="Read Publication" /></a></p>
+
+<hr />
 
 <p align="center"><a href="https://firestorm12344.github.io/#work"><strong>Explore interactive portfolio ↗</strong></a></p>
 
-<hr />
 
 ## Selected publications
 

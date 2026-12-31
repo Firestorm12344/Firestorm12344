@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="357" height="25" viewBox="0 0 357 25">
+<rect x="0" y="1" width="53" height="23" rx="11.5" fill="#303236"/>
+<text x="26.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">APIs</text>
+<rect x="60" y="1" width="106" height="23" rx="11.5" fill="#303236"/>
+<text x="113.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">PostgreSQL</text>
+<rect x="173" y="1" width="71" height="23" rx="11.5" fill="#303236"/>
+<text x="208.5" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Docker</text>
+<rect x="251" y="1" width="106" height="23" rx="11.5" fill="#303236"/>
+<text x="304.0" y="16" text-anchor="middle" fill="#eeeeee" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">Automation</text>
+</svg>
